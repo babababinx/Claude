@@ -1,0 +1,12 @@
+# Segreti
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# OS
+.DS_Store

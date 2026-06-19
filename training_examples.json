@@ -1,0 +1,29 @@
+[
+  {
+    "id": "esempio-1",
+    "lingua": "it",
+    "rating": 5,
+    "piattaforma": "Booking",
+    "recensione": "Hotel perfetto per una sosta di lavoro. Camera silenziosissima, letto comodo e colazione abbondante. Personale alla reception gentilissimo e disponibile anche a tarda sera. Tornerò sicuramente.",
+    "risposta": "Gentile Ospite,\n\nla ringraziamo di cuore per le sue bellissime parole. Siamo davvero felici che abbia apprezzato la tranquillità della camera e l'accoglienza del nostro personale alla reception, che è a disposizione 24 ore su 24 proprio per garantire a tutti gli ospiti la massima serenità, a qualsiasi ora.\n\nLa aspettiamo con piacere in occasione del suo prossimo viaggio a Forlì.\n\nCordiali saluti,\nLa Direzione\nHotel San Giorgio, Sure Hotel Collection by Best Western",
+    "note": "ESEMPIO DI PARTENZA — sostituiscilo con una tua risposta reale per insegnare lo stile."
+  },
+  {
+    "id": "esempio-2",
+    "lingua": "it",
+    "rating": 2,
+    "piattaforma": "Google",
+    "recensione": "Posizione comoda vicino all'uscita dell'autostrada, ma la camera era più piccola del previsto e il bagno aveva bisogno di manutenzione. Mi aspettavo di più da un quattro stelle.",
+    "risposta": "Gentile Ospite,\n\nla ringraziamo per aver condiviso la sua esperienza e ci dispiace sinceramente che il suo soggiorno non sia stato all'altezza delle sue aspettative. Il suo riscontro è prezioso: abbiamo già segnalato al nostro reparto manutenzione il problema riscontrato in bagno, così da intervenire al più presto.\n\nCi farebbe piacere poterla accogliere nuovamente e offrirle un'esperienza all'altezza del nostro standard. Per qualsiasi esigenza resta a disposizione la nostra reception.\n\nCordiali saluti,\nLa Direzione\nHotel San Giorgio, Sure Hotel Collection by Best Western",
+    "note": "ESEMPIO DI PARTENZA — sostituiscilo con una tua risposta reale."
+  },
+  {
+    "id": "esempio-3",
+    "lingua": "en",
+    "rating": 4,
+    "piattaforma": "TripAdvisor",
+    "recensione": "Great location right by the motorway exit, very convenient for the trade fair. Room was clean and quiet. Breakfast could have a bit more variety but overall a very good stay.",
+    "risposta": "Dear Guest,\n\nthank you very much for taking the time to share your feedback. We are delighted that you appreciated our convenient location near the motorway exit and the Forlì exhibition centre, as well as the comfort and quietness of your room.\n\nWe have taken note of your comment about the breakfast variety and will share it with our team to keep improving. We very much hope to welcome you back on your next visit.\n\nKind regards,\nThe Management\nHotel San Giorgio, Sure Hotel Collection by Best Western",
+    "note": "ESEMPIO DI PARTENZA in inglese — utile perché molte recensioni arrivano da ospiti stranieri."
+  }
+]
